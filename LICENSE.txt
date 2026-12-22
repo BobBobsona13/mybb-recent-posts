@@ -1,0 +1,5 @@
+Recent Posts for MyBB
+Copyright (c) Beyondchat Team
+
+Released under the GNU Lesser General Public License, version 3 (LGPL-3.0), the same licence as MyBB.
+https://www.gnu.org/licenses/lgpl-3.0.html
